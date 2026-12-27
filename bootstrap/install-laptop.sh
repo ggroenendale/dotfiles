@@ -487,12 +487,12 @@ arch_setup() {
     # Install gopass 
     if ! [ -x "$(command -v gopass)" ]; then
         __task "Installing gopass"
-        _cmd "sudo pacman -S gopass gnupg"
-        if ! [ -x "$(gpg --list-secret-keys)" ]; then
-            _cmd "gpg --full-generate-key"
-        fi
+       # _cmd "sudo pacman -S gopass gnupg"
+       # if ! [ -x "$(gpg --list-secret-keys)" ]; then
+       #     _cmd "gpg --full-generate-key"
+       # fi
         # Initialize gopass
-        _cmd "gopass init"
+       # _cmd "gopass init"
     fi
 
     # Install Ansible Python dependencies

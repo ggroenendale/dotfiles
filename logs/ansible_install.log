@@ -1,0 +1,287 @@
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/bootstrap.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display bootstrap start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Bootstrap Playbook Started ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Debug Ansible version variable ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    Debugging: ansible_version
+  ----------------------------------------------------------------------
+        {'full': '2.22.1',
+         'major': '2',
+         'minor': '22',
+         'revision': '1',
+         'string': '2.22.1'}
+  ----------------------------------------------------------------------
+  ----------------------------------------------------------------------
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Detect operating system ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    Detected OS: Archlinux NA (Archlinux)
+  ----------------------------------------------------------------------
+  [TASK START] --- Set OS family fact ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Load vault variables ---
+  [TASK FAILED]: Load vault variables - Task failed: Action failed: Unknown error.
+  ----------------------------------------------------------------------
+  [TASK START] --- Check Python version ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Python 3.14.10 meets minimum 3.8
+  ----------------------------------------------------------------------
+  [TASK START] --- Check Ansible version ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Ansible 2.22.1 meets minimum 2.14
+  ----------------------------------------------------------------------
+  [TASK START] --- Check git is available ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Assert git is installed ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    git is available: git version 2.98.0
+  ----------------------------------------------------------------------
+  [TASK START] --- Check network connectivity to GitHub ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK (unknown bytes)
+  ----------------------------------------------------------------------
+  [TASK START] --- Report GitHub connectivity ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+     ✅ GitHub reachable (HTTP 200) 
+  ----------------------------------------------------------------------
+  [TASK START] --- Ensure ~/.ssh directory exists with correct permissions ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Check if SSH config exists ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Create default SSH config if missing ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Check if required Ansible collections are installed ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Report collection status ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    Ansible collections are available
+  ----------------------------------------------------------------------
+  [TASK START] --- Include package management role (Arch Linux — Paru AUR helper) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/package_management
+  [TASK START] --- common/git : Display Common Git Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Common Git Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- common/git : If Arch, Include Arch Git Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/common/git/tasks/arch.yaml
+  [TASK START] --- common/git : Ensure git is installed (Arch) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- common/git : Display Common Git Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Common Git Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Bootstrap summary ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Bootstrap Complete ===
+    OS: Archlinux NA
+    Python: 3.14.10
+    Ansible: 2.22.1
+    GitHub: reachable
+    Next: Run the machine-specific playbook (e.g., laptop.yaml, workstation.yaml, server.yaml)
+    Extras: Extras Success
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - The role 'system/networking/firewall' was not found in: /home/geoff/.dotfiles/ansible/playbooks/roles:/home/geoff/.dotfiles/ansible/roles:/home/geoff/.dotfiles/ansible/playbooks
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - The role 'system/networking/firewall' was not found in: /home/geoff/.dotfiles/ansible/playbooks/roles:/home/geoff/.dotfiles/ansible/roles:/home/geoff/.dotfiles/ansible/playbooks
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
