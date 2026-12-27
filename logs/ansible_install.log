@@ -285,3 +285,2340 @@
   [TASK START] --- Include System Roles ---
   [TASK FAILED]: Include System Roles - role definitions must contain a role name
   ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - The `loop` value must resolve to a 'list', not 'NoneType'.
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  [TASK FAILED]: Include Hardware Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  [TASK FAILED]: Include Hardware Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/graphics
+  [TASK START] --- Include Hardware Roles ---
+  [TASK FAILED]: Include Hardware Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  [TASK FAILED]: Include Hardware Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  [TASK FAILED]: Include Hardware Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/graphics
+  [TASK START] --- Include Hardware Roles ---
+  [TASK FAILED]: Include Hardware Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Updated package db
+package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  [TASK FAILED]: hardware/bluetooth : Install Bluetooth stack - Failed to install package(s)
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Updated package db
+package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Updated package db
+package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  [TASK FAILED]: hardware/bluetooth : Install Bluetooth stack - One or more items failed
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Updated package db
+package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  [TASK FAILED]: hardware/bluetooth : Start Bluetooth service - Unable to enable service bluetooth: Failed to enable unit: Access denied as the requested operation requires interactive authentication. However, interactive authentication has not been enabled by the calling program.
+
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Updated package db
+package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Add user to lp group (for Bluetooth) ---
+  [TASK FAILED]: hardware/bluetooth : Add user to lp group (for Bluetooth) - usermod: Permission denied.
+usermod: cannot lock /etc/passwd; try again later.
+
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Updated package db
+package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Add user to lp group (for Bluetooth) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Set Bluetooth auto-power-on ---
+  [TASK FAILED]: hardware/bluetooth : Set Bluetooth auto-power-on - Task failed: Module failed: Could not make backup of '/etc/bluetooth/main.conf' to '/etc/bluetooth/main.conf.40219.2026-12-26@18:37:20~': [Errno 13] Permission denied: '/etc/bluetooth/main.conf.40219.2026-12-26@18:37:20~'
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Updated package db
+package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Add user to lp group (for Bluetooth) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Updated package db
+package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Add user to lp group (for Bluetooth) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Set Bluetooth auto-power-on ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Configure PulseAudio for A2DP ---
+  [TASK FAILED]: hardware/bluetooth : Configure PulseAudio for A2DP - Task failed: A 'when' expression failed: Error while evaluating conditional: object of type 'dict' has no attribute 'packages'
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  [TASK FAILED]: hardware/audio : Install pipewire - Task failed: Duplicate become password prompt encountered waiting for become success.
+>>> Standard Error
+[sudo via ansible, key=fdsopwcebhrayacrfwnzaqofykbbojve] password:
+Sorry, try again.
+[sudo via ansible, key=fdsopwcebhrayacrfwnzaqofykbbojve] password:
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Add user to lp group (for Bluetooth) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Set Bluetooth auto-power-on ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Gather installed package facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : Display Hardware Mouse Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Mouse Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : If Arch, Include Arch Hardware Mouse Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/mouse/tasks/arch.yaml
+  [TASK START] --- hardware/mouse : Install solaar for MX Master 3 Mouse ---
+  [TASK FAILED]: hardware/mouse : Install solaar for MX Master 3 Mouse - Failed to install package(s)
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Add user to lp group (for Bluetooth) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Set Bluetooth auto-power-on ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Gather installed package facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : Display Hardware Mouse Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Mouse Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : If Arch, Include Arch Hardware Mouse Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/mouse/tasks/arch.yaml
+  [TASK START] --- hardware/mouse : Install solaar for MX Master 3 Mouse ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Installed 5 package(s)
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : Display Hardware Mouse Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Mouse Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Core Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Core Roles ---
+  [TASK FAILED]: Include Core Roles - The role 'core/base_packages' was not found in: /home/geoff/.dotfiles/ansible/playbooks/roles:/home/geoff/.dotfiles/ansible/roles:/home/geoff/.dotfiles/ansible/playbooks
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Core Roles ---
+  [TASK FAILED]: Include Core Roles - The role 'core/users' was not found in: /home/geoff/.dotfiles/ansible/playbooks/roles:/home/geoff/.dotfiles/ansible/roles:/home/geoff/.dotfiles/ansible/playbooks
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Core Roles ---
+  [TASK FAILED]: Include Core Roles - The role 'core/security' was not found in: /home/geoff/.dotfiles/ansible/playbooks/roles:/home/geoff/.dotfiles/ansible/roles:/home/geoff/.dotfiles/ansible/playbooks
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - core/dotfiles
+  [TASK START] --- Include Core Roles ---
+  [TASK FAILED]: Include Core Roles - The role 'core/fonts' was not found in: /home/geoff/.dotfiles/ansible/playbooks/roles:/home/geoff/.dotfiles/ansible/roles:/home/geoff/.dotfiles/ansible/playbooks
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Core Roles ---
+  [TASK FAILED]: Include Core Roles - The role 'core/systemd' was not found in: /home/geoff/.dotfiles/ansible/playbooks/roles:/home/geoff/.dotfiles/ansible/roles:/home/geoff/.dotfiles/ansible/playbooks
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/base_packages
+  [TASK START] --- Include System Roles ---
+  [TASK FAILED]: Include System Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/security/firewall
+  [INCLUDE TASKS] - system/security/ssh
+  [INCLUDE TASKS] - system/networking/dns
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/base_packages
+  [INCLUDE TASKS] - system/users
+  [INCLUDE TASKS] - system/security/firewall
+  [INCLUDE TASKS] - system/security/ssh
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/users : Display User Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin User Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/users : If Arch, Include Arch Users Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/users/tasks/arch.yaml
+  [TASK START] --- system/users : Create user accounts ---
+  [TASK FAILED]: system/users : Create user accounts - Task failed: 'arch_users' is undefined
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/base_packages
+  [INCLUDE TASKS] - system/security/firewall
+  [INCLUDE TASKS] - system/security/ssh
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/security/ssh : Display Security - SSH Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : If Arch, Include Arch SSH Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/ssh/tasks/arch.yaml
+  [TASK START] --- system/security/ssh : Install OpenSSH (standard SSH server/client) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Ensure SSH directory exists ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/base_packages
+  [INCLUDE TASKS] - system/security/firewall
+  [INCLUDE TASKS] - system/security/ssh
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/security/ssh : Display Security - SSH Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : If Arch, Include Arch SSH Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/ssh/tasks/arch.yaml
+  [TASK START] --- system/security/ssh : Install OpenSSH (standard SSH server/client) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Ensure SSH directory exists ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Configure sshd_config (secure defaults) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Enable SSH service (but don't start yet) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Generate SSH host keys if missing ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Validate sshd_config syntax ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Start SSH service (final step) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Display Security - SSH Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Display Security - Firewall Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - Firewall Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : If Arch, Include Arch Firewall Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/firewall/tasks/arch.yaml
+  [TASK START] --- system/security/firewall : Install nftables ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Ensure nftables service is enabled and started ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Create a basic nftables ruleset file ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Apply the nftables ruleset immediately ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Ensure nftables starts on boot with the correct rules ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Disable any legacy iptables services if present (optional) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Display Security - Firewall Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Security - Firewall Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Display Security - SSH Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : If Arch, Include Arch SSH Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/ssh/tasks/arch.yaml
+  [TASK START] --- system/security/ssh : Install OpenSSH (standard SSH server/client) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Ensure SSH directory exists ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Configure sshd_config (secure defaults) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Enable SSH service (but don't start yet) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Generate SSH host keys if missing ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Validate sshd_config syntax ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Start SSH service (final step) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Display Security - SSH Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Add user to lp group (for Bluetooth) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Set Bluetooth auto-power-on ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Gather installed package facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : Display Hardware Mouse Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Mouse Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : If Arch, Include Arch Hardware Mouse Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/mouse/tasks/arch.yaml
+  [TASK START] --- hardware/mouse : Install solaar for MX Master 3 Mouse ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : Display Hardware Mouse Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Mouse Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Core Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Core Roles ---
+  [TASK FAILED]: Include Core Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/base_packages
+  [INCLUDE TASKS] - system/security/firewall
+  [INCLUDE TASKS] - system/security/ssh
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/security/ssh : Display Security - SSH Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : If Arch, Include Arch SSH Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/ssh/tasks/arch.yaml
+  [TASK START] --- system/security/ssh : Install OpenSSH (standard SSH server/client) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Ensure SSH directory exists ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Configure sshd_config (secure defaults) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Enable SSH service (but don't start yet) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Generate SSH host keys if missing ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Validate sshd_config syntax ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Start SSH service (final step) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Display Security - SSH Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Display Security - Firewall Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - Firewall Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : If Arch, Include Arch Firewall Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/firewall/tasks/arch.yaml
+  [TASK START] --- system/security/firewall : Install nftables ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Ensure nftables service is enabled and started ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Create a basic nftables ruleset file ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Apply the nftables ruleset immediately ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Ensure nftables starts on boot with the correct rules ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Disable any legacy iptables services if present (optional) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Display Security - Firewall Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Security - Firewall Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Display Security - SSH Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : If Arch, Include Arch SSH Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/ssh/tasks/arch.yaml
+  [TASK START] --- system/security/ssh : Install OpenSSH (standard SSH server/client) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Ensure SSH directory exists ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Configure sshd_config (secure defaults) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Enable SSH service (but don't start yet) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Generate SSH host keys if missing ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Validate sshd_config syntax ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Start SSH service (final step) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Display Security - SSH Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Add user to lp group (for Bluetooth) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Set Bluetooth auto-power-on ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Gather installed package facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : Display Hardware Mouse Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Mouse Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : If Arch, Include Arch Hardware Mouse Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/mouse/tasks/arch.yaml
+  [TASK START] --- hardware/mouse : Install solaar for MX Master 3 Mouse ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : Display Hardware Mouse Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Mouse Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Core Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - desktop/fonts
+  [TASK START] --- desktop/fonts : Display Core Fonts Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin System Bootloader Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- desktop/fonts : If Arch, Include Arch Fonts Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/desktop/fonts/tasks/arch.yaml
+  [TASK START] --- desktop/fonts : Include OS-specific variables ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- desktop/fonts : Install font packages via system package manager ---
+  [TASK FAILED]: desktop/fonts : Install font packages via system package manager - Failed to list package nerd-fonts-symbols
+  ----------------------------------------------------------------------
+======================================================================
+======================================================================
+[PLAYBOOK START]: Starting Playbook - /home/geoff/.dotfiles/ansible/playbooks/laptop.yaml
+  [TASK START] --- Gathering Facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- Display Laptop Playbook start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Laptop Playbook Started - v0.1 ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include System Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - system/base_packages
+  [INCLUDE TASKS] - system/security/firewall
+  [INCLUDE TASKS] - system/security/ssh
+  [INCLUDE TASKS] - system/networking/dns
+  [TASK START] --- system/security/ssh : Display Security - SSH Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : If Arch, Include Arch SSH Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/ssh/tasks/arch.yaml
+  [TASK START] --- system/security/ssh : Install OpenSSH (standard SSH server/client) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Ensure SSH directory exists ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Configure sshd_config (secure defaults) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Enable SSH service (but don't start yet) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Generate SSH host keys if missing ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Validate sshd_config syntax ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Start SSH service (final step) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Display Security - SSH Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Display Security - Firewall Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - Firewall Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : If Arch, Include Arch Firewall Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/firewall/tasks/arch.yaml
+  [TASK START] --- system/security/firewall : Install nftables ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Ensure nftables service is enabled and started ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Create a basic nftables ruleset file ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Apply the nftables ruleset immediately ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Ensure nftables starts on boot with the correct rules ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Disable any legacy iptables services if present (optional) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/firewall : Display Security - Firewall Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Security - Firewall Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Display Security - SSH Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : If Arch, Include Arch SSH Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/system/security/ssh/tasks/arch.yaml
+  [TASK START] --- system/security/ssh : Install OpenSSH (standard SSH server/client) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Ensure SSH directory exists ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Configure sshd_config (secure defaults) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Enable SSH service (but don't start yet) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Generate SSH host keys if missing ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Validate sshd_config syntax ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Start SSH service (final step) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- system/security/ssh : Display Security - SSH Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Security - SSH Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- system/networking/dns : Display Networking - DNS Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Networking - DNS Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Hardware Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - hardware/audio
+  [INCLUDE TASKS] - hardware/bluetooth
+  [INCLUDE TASKS] - hardware/graphics
+  [INCLUDE TASKS] - hardware/mouse
+  [TASK START] --- hardware/audio : Display Hardware Audio Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : If Arch, Include Arch Hardware Audio Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/audio/tasks/arch.yaml
+  [TASK START] --- hardware/audio : Install pipewire ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/audio : Display Hardware Audio Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Audio Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : If Arch, Include Arch Hardware Bluetooth Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/bluetooth/tasks/arch.yaml
+  [TASK START] --- hardware/bluetooth : Install Bluetooth stack ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Load btusb module ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Start Bluetooth service ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Add user to lp group (for Bluetooth) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Set Bluetooth auto-power-on ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Gather installed package facts ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/bluetooth : Display Hardware Bluetooth Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Bluetooth Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : Display Hardware Mouse Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin Hardware Mouse Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : If Arch, Include Arch Hardware Mouse Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/hardware/mouse/tasks/arch.yaml
+  [TASK START] --- hardware/mouse : Install solaar for MX Master 3 Mouse ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    package(s) already installed
+  ----------------------------------------------------------------------
+  [TASK START] --- hardware/mouse : Display Hardware Mouse Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Hardware Mouse Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Core Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - desktop/fonts
+  [TASK START] --- desktop/fonts : Display Core Fonts Config Start ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === Begin System Bootloader Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- desktop/fonts : If Arch, Include Arch Fonts Config ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [INCLUDE TASKS] - /home/geoff/.dotfiles/ansible/roles/desktop/fonts/tasks/arch.yaml
+  [TASK START] --- desktop/fonts : Include OS-specific variables ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- desktop/fonts : Install font packages via system package manager ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    Installed 4 package(s)
+  ----------------------------------------------------------------------
+  [TASK START] --- desktop/fonts : Check if fonts are already installed (package manager succeeded) ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    OK
+  ----------------------------------------------------------------------
+  [TASK START] --- desktop/fonts : Display Core Fonts Config End ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+  ----------------------------------------------------------------------
+    === End Core Fonts Role Configuration ===
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  ----------------------------------------------------------------------
+    [TASK INFO]
+    All items completed
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------
+  [TASK START] --- Include Desktop Roles ---
+  [TASK FAILED]: Include Desktop Roles - role definitions must contain a role name
+  ----------------------------------------------------------------------

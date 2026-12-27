@@ -1,4 +1,5 @@
 - name: Install solaar for MX Master 3 Mouse
+  become: true
   pacman:
     name:
       - solaar

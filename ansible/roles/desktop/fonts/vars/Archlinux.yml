@@ -3,6 +3,6 @@
 font_packages:
   - ttf-mononoki-nerd
   - ttf-sourcecodepro-nerd
-  - nerd-fonts-symbols
+#  - nerd-fonts-symbols
   - ttf-nerd-fonts-symbols-mono
 

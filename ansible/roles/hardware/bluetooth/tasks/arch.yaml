@@ -1,12 +1,15 @@
 # Install required packages
 - name: Install Bluetooth stack
+  become: true
   pacman:
-    name:
-      - bluez
-      - bluez-utils
-      #- pulseaudio-bluetooth # For audio support
-      - blueman # GUI manager (optional)
+    name: "{{ item }}"
     state: present
+  loop:
+    - bluez
+    - bluez-utils
+    - blueman
+  loop_control:
+    label: "{{ item }}"
 
 # Load kernel module
 - name: Load btusb module
@@ -16,13 +19,15 @@
 
 # Enable services
 - name: Start Bluetooth service
+  become: true
   systemd:
     name: bluetooth
-    enabled: yes
+    enabled: true
     state: started
 
 # Configure user permissions (replace 'user' with your username)
 - name: Add user to lp group (for Bluetooth)
+  become: true
   user:
     name: "{{ ansible_user_id }}"
     groups: lp
@@ -30,6 +35,7 @@
 
 # Configure auto-power-on
 - name: Set Bluetooth auto-power-on
+  become: true
   lineinfile:
     path: /etc/bluetooth/main.conf
     regexp: "^#AutoEnable="
@@ -38,9 +44,13 @@
   notify: Restart bluetooth
 
 # Optional: Enable A2DP sink (high-quality audio)
+- name: Gather installed package facts
+  package_facts:
+    manager: auto
+
 - name: Configure PulseAudio for A2DP
   lineinfile:
     path: /etc/pulse/system.pa
     line: "load-module module-bluetooth-policy"
     create: yes
-  when: "'pulseaudio' in ansible_facts.packages"
+  when: "'pulseaudio' in (ansible_facts.packages | default({}))"

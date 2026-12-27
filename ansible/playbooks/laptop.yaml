@@ -18,6 +18,10 @@
     is_arch: "{{ 'Arch' in ansible_facts.distribution }}"
     # List roles to include and apply to the playbook, use
     system_roles_to_apply:
+      - system/base_packages
+     # - system/users
+      - system/security/firewall
+      - system/security/ssh
      # - system/bootloader
      # - system/file_system
      # - system/networking/firewall
@@ -31,12 +35,12 @@
       - hardware/graphics
       - hardware/mouse
     core_roles_to_apply:
-      - core/base_packages
-      - core/users
-      - core/security
-      - core/dotfiles
-      - core/fonts
-      - core/systemd
+     # - core/base_packages
+     # - core/users
+     # - core/security
+     # - core/dotfiles
+      - desktop/fonts
+     # - core/systemd
     desktop_roles_to_apply:
       - desktop/authentication
       - desktop/login_manager
@@ -50,6 +54,7 @@
       - desktop/terminals
       - desktop/clipboard
       - desktop/theme
+      - desktop/dotfiles
     dev_roles_to_apply:
       - dev/build_tools
       - dev/version_control
@@ -65,7 +70,7 @@
   tasks:
     - name: Display Laptop Playbook start
       ansible.builtin.debug:
-        msg: "=== Laptop Playbook Started ==="
+        msg: "=== Laptop Playbook Started - v0.1 ==="
 
     - name: Include System Roles
       ansible.builtin.include_role:

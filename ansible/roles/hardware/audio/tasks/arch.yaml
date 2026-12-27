@@ -1,8 +1,10 @@
 - name: Install pipewire
   become: true
   pacman:
-    name:
-      - pipewire
-      - wireplumber
+    name: "{{ item }}"
     state: present
-    update_cache: true
+  loop:
+    - pipewire
+    - wireplumber
+  loop_control: 
+    label: "{{ item }}"
