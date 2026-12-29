@@ -9,14 +9,13 @@
       - egl-wayland
     state: present
     update_cache: true
-
-- name: Ensure Hyprland config directory exists
-  file:
-    path: "{{ hypr_config_dir }}"
-    state: directory
-    owner: "{{ target_user }}"
-    group: "{{ target_user }}"
-    mode: '0755'
+#- name: Ensure Hyprland config directory exists
+#  file:
+#    path: "{{ hypr_config_dir }}"
+#    state: directory
+#    owner: "{{ target_user }}"
+#    group: "{{ target_user }}"
+#    mode: '0755'
 
 #- name: Overwrite Hyprland config
 #  copy:
