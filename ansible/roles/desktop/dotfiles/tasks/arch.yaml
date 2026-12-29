@@ -58,31 +58,31 @@
   loop: "{{ stow_map }}"
   register: target_stats
 
-- name: Remove incorrect files or wrong symlinks
-  file:
-    path: "{{ item.item.target }}"
-    state: absent
-  loop: "{{ target_stats.results | default([]) }}"
-  when: >
-    item.stat.exists and (
-      not item.stat.islnk or
-      item.stat.lnk_source != item.item.source
-    )
+#- name: Remove incorrect files or wrong symlinks
+#  file:
+#    path: "{{ item.item.target }}"
+#    state: absent
+#  loop: "{{ target_stats.results | default([]) }}"
+#  when: >
+#    item.stat.exists and (
+#      not item.stat.islnk or
+#      item.stat.lnk_source != item.item.source
+#    )
 
 # ====================================================================
 # Copy the jinja template file injecting any ansible variables inside
 # it to the destination folder
-- name: Deploy stow config
-  ansible.builtin.template:
-    src: .stowrc.j2
-    dest: "{{ ansible_facts.env.HOME }}/.dotfiles/stow/.stowrc"
+#- name: Deploy stow config
+#  ansible.builtin.template:
+#    src: .stowrc.j2
+#    dest: "{{ ansible_facts.env.HOME }}/.dotfiles/stow/.stowrc"
 
 # ====================================================================
 # Copy all the files within each stow directory into their respective
 # folders using stow. This should also create symlinks.
-- name: Stow all packages dynamically
-  ansible.builtin.command: >
-    stow {{ item.path | basename }}
-  args:
-    chdir: "{{ ansible_facts.env.HOME }}/.dotfiles/stow"
-  loop: "{{ stow_dirs.files }}"
+#- name: Stow all packages dynamically
+#  ansible.builtin.command: >
+#    stow {{ item.path | basename }}
+#  args:
+#    chdir: "{{ ansible_facts.env.HOME }}/.dotfiles/stow"
+#  loop: "{{ stow_dirs.files }}"
