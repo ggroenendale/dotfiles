@@ -1154,35 +1154,49 @@ return {
 			{ "<leader>ac", "<cmd>AvanteChatNew<cr>", desc = "Avante: New Chat" },
 		},
 
-		-- Ensure the plugin loads after LazyVim's starter
-		init = function()
+		-- Runs after the plugin is loaded and setup() is called.
+		-- This is the correct place for monkey-patching since lazy.nvim
+		-- calls `config` after the plugin module is loaded.
+		config = function(_, opts)
+			require("avante").setup(opts)
+
 			-- Monkey-patch rag_service to support podman as a docker-compatible runner.
 			-- This avoids modifying plugin files directly, so updates won't overwrite our changes.
-			vim.api.nvim_create_autocmd("User", {
-				pattern = "AvantePluginLoaded",
-				once = true,
-				callback = function()
-					local ok, rag = pcall(require, "avante.rag_service")
-					if ok then
-						-- Override get_rag_service_runner to treat podman as docker
-						local orig_get_runner = rag.get_rag_service_runner
-						rag.get_rag_service_runner = function()
-							local runner = (
-								require("avante.config").rag_service and require("avante.config").rag_service.runner
-							) or "docker"
-							if runner == "podman" then
-								return "docker"
-							end
-							return runner
-						end
-						-- Override get_rag_service_url to use 127.0.0.1 instead of localhost
-						-- (avoids potential IPv6 resolution issues with podman)
-						rag.get_rag_service_url = function()
-							return string.format("http://127.0.0.1:%d", rag.get_rag_service_port())
-						end
+			local ok_rag, rag = pcall(require, "avante.rag_service")
+			if ok_rag then
+				-- Override get_rag_service_runner to treat podman as docker
+				rag.get_rag_service_runner = function()
+					local runner = (
+						require("avante.config").rag_service and require("avante.config").rag_service.runner
+					) or "docker"
+					if runner == "podman" then
+						return "docker"
 					end
-				end,
-			})
+					return runner
+				end
+				-- Override get_rag_service_url to use 127.0.0.1 instead of localhost
+				-- (avoids potential IPv6 resolution issues with podman)
+				rag.get_rag_service_url = function()
+					return string.format("http://127.0.0.1:%d", rag.get_rag_service_port())
+				end
+			end
+
+			-- Monkey-patch the bash tool to add a nil check for input.path.
+			-- Upstream bug: LLM can send a bash tool call without a `path` field,
+			-- causing `Helpers.get_abs_path(nil)` to crash in path.lua:20.
+			-- view.lua has the guard (`if not input.path then return false, "path is required" end`)
+			-- but bash.lua was not given the same nil check.
+			-- This patch survives plugin updates since we don't modify plugin files.
+			local ok_bash, bash = pcall(require, "avante.llm_tools.bash")
+			if ok_bash and bash then
+				local orig_func = bash.func
+				bash.func = function(input, opts)
+					if not input.path then
+						return false, "path is required"
+					end
+					return orig_func(input, opts)
+				end
+			end
 		end,
 	},
 
