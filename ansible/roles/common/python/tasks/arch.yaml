@@ -1,3 +1,13 @@
 #- name: Install Pyenv
 #  command: |
 #    curl -fsSL https://pyenv.run | bash
+
+- name: Install pipx and dependencies
+  become: true
+  pacman:
+    name:
+      - python-pipx
+      - python-gobject
+      - python-cairo
+      - gtk3
+    state: present
