@@ -1373,4 +1373,118 @@ Defined 10 comprehensive requirements for the users role:
 ### Outcome
 Successfully transformed the empty README into a comprehensive documentation file that serves both as reference documentation and a roadmap for future development. The requirements section provides clear guidance for implementing the remaining features across all supported distributions.
 
+---
+
+## Task: Private KnowledgeBase Directory Creation
+**Date**: 2026-08-02
+**Agent**: Claude
+**Task Description**: Create a private KnowledgeBase directory for personal notes that must never be committed to the public dotfiles repository
+
+### Operations Performed
+
+#### 1. KnowledgeBase Directory Creation
+- Created `KnowledgeBase/` directory at repository root
+- Created `KnowledgeBase/README.md` with:
+  - Clear warning that contents are private and NOT committed
+  - Purpose description for personal notes
+  - Rules section (never commit, never symlink, never reference for context)
+  - Suggested structure for organizing notes
+  - Documentation of git ignore and stow ignore exclusions
+
+#### 2. Git Ignore Configuration
+- Added `KnowledgeBase/` to `.gitignore` with comment explaining it's private notes that must never be committed
+- Ensures the public dotfiles repository never contains private notes
+
+#### 3. Stow Ignore Configuration
+- Added `^KnowledgeBase$` to `.stow-local-ignore`
+- Ensures GNU Stow never symlinks the KnowledgeBase directory to the home directory
+
+#### 4. Main README Update
+- Added `KnowledgeBase/` to the repository structure diagram
+- Added a dedicated "Private Notes (KnowledgeBase)" section explaining:
+  - The directory is private and never committed
+  - Excluded via `.gitignore`
+  - Excluded via `.stow-local-ignore`
+  - AI agents must not reference KnowledgeBase contents unless explicitly requested
+
+#### 5. avante.nvim Rules Update
+- Updated `.avante/rules/dotfiles.avanterules` with:
+  - Added `KnowledgeBase/` to project structure listing
+  - Added "KnowledgeBase Restrictions (CRITICAL)" section with:
+    - Private notes that are NOT committed
+    - Repository is public - contents must never be committed or pushed
+    - NEVER reference KnowledgeBase contents for AI context unless user explicitly requests
+    - KnowledgeBase may contain many notes - referencing would overload context window
+    - Do not read, list, or search KnowledgeBase files unless user specifically asks
+
+### Files Created/Modified
+1. `KnowledgeBase/README.md` - Created (private notes directory)
+2. `.gitignore` - Added `KnowledgeBase/` exclusion
+3. `.stow-local-ignore` - Added `^KnowledgeBase$` exclusion
+4. `README.md` - Added KnowledgeBase to structure and dedicated section
+5. `.avante/rules/dotfiles.avanterules` - Added KnowledgeBase restrictions
+6. `AGENTS.md` - Added this task entry
+
+### Key Features Implemented
+- **Private Notes Space**: Dedicated directory for personal notes
+- **Git Protection**: KnowledgeBase excluded from git via `.gitignore`
+- **Stow Protection**: KnowledgeBase excluded from symlinking via `.stow-local-ignore`
+- **AI Context Protection**: Rules prohibit referencing KnowledgeBase for context unless explicitly requested
+- **Documentation**: Clear documentation in README, KnowledgeBase README, and avante rules
+
+### Outcome
+Successfully created a private KnowledgeBase directory for personal notes that is fully protected from being committed to the public dotfiles repository. The implementation includes multiple layers of protection (git ignore, stow ignore, AI rules) and comprehensive documentation across all relevant files.
+
+---
+
+## Task: KnowledgeBase Git Ignore Strategy Update
+**Date**: 2026-08-02
+**Agent**: Claude
+**Task Description**: Update the KnowledgeBase git ignore strategy so the folder and README.md are committed to the repository, while all other contents remain git-ignored
+
+### Operations Performed
+
+#### 1. Root .gitignore Update
+- Removed `KnowledgeBase/` from the root `.gitignore`
+- The folder is no longer ignored at the repository level
+
+#### 2. KnowledgeBase/.gitignore Creation
+- Created `KnowledgeBase/.gitignore` using a whitelist approach:
+  - `*` ignores everything in the directory by default
+  - `!README.md` un-ignores the README file
+  - `!.gitignore` un-ignores the .gitignore file itself
+- This ensures only `README.md` and `.gitignore` are committed, while all notes and subdirectories remain ignored
+
+#### 3. KnowledgeBase/README.md Update
+- Updated the README to reflect the new git ignore strategy
+- Clarified that the folder, README.md, and .gitignore are committed
+- Documented the whitelist approach in the "Git Ignore Strategy" section
+
+#### 4. Main README Update
+- Updated the "Private Notes (KnowledgeBase)" section:
+  - **Folder committed**: The `KnowledgeBase/` folder and its `README.md` are committed to the repository
+  - **Contents ignored**: All other files and subdirectories inside `KnowledgeBase/` are git-ignored via `KnowledgeBase/.gitignore`
+  - **Not symlinked**: Excluded via `.stow-local-ignore`
+  - **Not referenced**: AI agents must not reference KnowledgeBase contents for context unless explicitly requested
+
+#### 5. avante.nvim Rules Update
+- Updated `.avante/rules/dotfiles.avanterules`:
+  - Changed "NOT committed" to "only the folder, `README.md`, and `.gitignore` are committed"
+  - Clarified that KnowledgeBase notes and contents must never be committed or pushed
+
+### Files Created/Modified
+1. `.gitignore` - Removed `KnowledgeBase/` exclusion
+2. `KnowledgeBase/.gitignore` - Created with whitelist approach
+3. `KnowledgeBase/README.md` - Updated git ignore strategy documentation
+4. `README.md` - Updated to reflect folder+README committed, contents ignored
+5. `.avante/rules/dotfiles.avanterules` - Updated KnowledgeBase restrictions
+6. `AGENTS.md` - Added this task entry
+
+### Key Changes
+- **Before**: Entire `KnowledgeBase/` directory was git-ignored via root `.gitignore`
+- **After**: Only the `KnowledgeBase/` folder, `README.md`, and `.gitignore` are committed; all notes and subdirectories are git-ignored via `KnowledgeBase/.gitignore`
+
+### Outcome
+Successfully updated the KnowledgeBase git ignore strategy so the folder and README.md are committed to the repository, while all private notes and subdirectories remain git-ignored. The whitelist approach in `KnowledgeBase/.gitignore` ensures only the intended files are tracked.
+
 

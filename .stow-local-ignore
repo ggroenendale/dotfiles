@@ -30,6 +30,9 @@
 # Bootstrap scripts (not a stow package)
 ^bootstrap$
 
+# Private notes - never symlink
+^KnowledgeBase$
+
 # Note: Patterns are anchored (^ matches beginning of filename)
 # Use .* for wildcards, \. to match literal dot
 

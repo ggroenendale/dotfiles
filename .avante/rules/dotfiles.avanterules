@@ -39,7 +39,15 @@ You are working with a dotfiles repository for Arch Linux with Hyprland/Wayland.
   - `screenshot-scripts/`: Screen capture and recording scripts
 - `ansible/`: System provisioning playbooks
 - `.avante/rules/`: Project-specific AI rules
+- `KnowledgeBase/`: **PRIVATE notes - never commit, never symlink, never reference for context**
 - `~/.config/nvim/avante/rules/`: Global AI rules
+
+## KnowledgeBase Restrictions (CRITICAL)
+- The `KnowledgeBase/` directory contains **private notes** - only the folder, `README.md`, and `.gitignore` are committed
+- The dotfiles repository is **public** - KnowledgeBase notes and contents must never be committed or pushed
+- **NEVER reference** KnowledgeBase contents for AI context unless the user explicitly requests it
+- The KnowledgeBase may contain many notes - referencing it would overload the AI context window
+- Do not read, list, or search KnowledgeBase files unless the user specifically asks
 
 ## Screen Capture System
 - **Keybindings**: PRINT (full), SHIFT+PRINT (region), SUPER+PRINT (window)
