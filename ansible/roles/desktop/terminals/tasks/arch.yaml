@@ -1,6 +1,7 @@
-- name: Install Wezterm
+- name: Install Kitty
   become: true
   pacman:
     name:
       - kitty
+      - starship
     state: present
