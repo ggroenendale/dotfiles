@@ -3,4 +3,4 @@ normal = ["Mononoki Nerd Font Mono"] # Will use the bundled Fira Code Nerd Font 
 italic = ["Mononoki Nerd Font Mono"]
 bold = ["Mononoki Nerd Font Mono"]
 bold_italic = ["Mononoki Nerd Font Mono"]
-size = 12
+size = 10
