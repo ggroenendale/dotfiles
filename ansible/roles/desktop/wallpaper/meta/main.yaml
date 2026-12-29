@@ -26,5 +26,7 @@ galaxy_info:
 dependencies:
   # Requires cargo build
   - role: common/rust
+  # Require common/python which installs pipx
+  - role: common/python
   # Requires wayand-protocol and wayland-client and cargo
   - role: desktop/wayland
