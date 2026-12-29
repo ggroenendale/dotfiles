@@ -10,9 +10,9 @@
     name: npm
     state: present
   become: true
-
-- name: Install nvm (Node Version Manager) for Arch
-  shell: curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
-  args:
-    creates: "{{ ansible_facts.env.HOME }}/.nvm/nvm.sh"
-  become: false
+# Maybe add a step to check if nvm is already installed
+#- name: Install nvm (Node Version Manager) for Arch
+#  shell: curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+#  args:
+#    creates: "{{ ansible_facts.env.HOME }}/.nvm/nvm.sh"
+#  become: false
