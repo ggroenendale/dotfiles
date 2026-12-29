@@ -26,3 +26,4 @@ lazy-lock.json
 # Ignore any unencrypted files so they are not publicy seen.
 *_unencrypted.yaml
 /logs
+/stow/.stowrc
