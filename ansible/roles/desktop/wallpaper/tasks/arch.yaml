@@ -1,10 +1,11 @@
-#- name: Install AWWW dependencies
-#  command: |
-#    paru -S swww --noconfirm
-
-- name: Clone AWWW repository
-  ansible.builtin.git:
-    repo: "https://codeberg.org/LGFae/awww.git"
-    dest: "~/awww"
+- name: Install AWWW from Pacman
+  become: true
+  pacman:
+    name: awww
+    state: present
+#- name: Clone AWWW repository
+#  ansible.builtin.git:
+#    repo: "https://codeberg.org/LGFae/awww.git"
+#    dest: "~/awww"
 
 #- name:
