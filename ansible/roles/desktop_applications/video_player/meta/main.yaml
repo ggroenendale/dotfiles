@@ -23,6 +23,6 @@ galaxy_info:
       versions:
         - all
 
-dependencies:
-  - role: graphics/nvidia
-  - role: graphics/opengl
+dependencies: []
+  #- role: graphics/nvidia
+  #- role: graphics/opengl

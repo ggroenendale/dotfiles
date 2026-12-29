@@ -9,7 +9,20 @@
       - egl-wayland
     state: present
     update_cache: true
-#- name: Install Hyprland
-#  command: |
-#    paru -S --noconfirm hyprland-git
 
+- name: Ensure Hyprland config directory exists
+  file:
+    path: "{{ hypr_config_dir }}"
+    state: directory
+    owner: "{{ target_user }}"
+    group: "{{ target_user }}"
+    mode: '0755'
+
+#- name: Overwrite Hyprland config
+#  copy:
+#    src: files/hyprland.conf
+#    dest: "{{ hypr_config_dir }}/hyprland.conf
+#    owner: "{{ target_user }}"
+#    group: "{{ target_user }}"
+#    mode: '0644'
+#  notify: Reload Hyprland

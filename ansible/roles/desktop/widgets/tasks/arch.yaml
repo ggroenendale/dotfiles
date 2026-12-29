@@ -27,9 +27,9 @@
 #    chdir: /tmp/eww
 #  when: not eww_exists.stat.exists
 
-- name: Make eww executable
-  become: true
-  command: |
-    cp /tmp/eww/target/release/eww /usr/local/bin/
-    chmod +x /usr/local/bin
-  when: not eww_exists.stat.exists
+#- name: Make eww executable
+#  become: true
+#  command: |
+#    cp /tmp/eww/target/release/eww /usr/local/bin/
+#    chmod +x /usr/local/bin
+#  when: not eww_exists.stat.exists

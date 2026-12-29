@@ -23,6 +23,6 @@ galaxy_info:
       versions:
         - all
 
-dependencies:
+dependencies: []
   # Requires git to be installed to clone
-  - role:
+  # - role:

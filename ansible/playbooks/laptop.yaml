@@ -56,7 +56,7 @@
       - desktop/theme
       - desktop/dotfiles
     dev_roles_to_apply:
-      - dev/build_tools
+      # - dev/build_tools
       - dev/version_control
       - dev/ide
     desktop_apps_to_apply:
@@ -78,6 +78,7 @@
       loop: "{{ system_roles_to_apply }}"
       loop_control:
         loop_var: role_item
+        label: "{{ item }}"
 
     - name: Include Hardware Roles
       ansible.builtin.include_role:
@@ -85,6 +86,7 @@
       loop: "{{ hardware_roles_to_apply }}"
       loop_control:
         loop_var: role_item
+        label: "{{ item }}"
 
     - name: Include Core Roles
       ansible.builtin.include_role:
@@ -92,6 +94,7 @@
       loop: "{{ core_roles_to_apply }}"
       loop_control:
         loop_var: role_item
+        label: "{{ item }}"
 
     - name: Include Desktop Roles
       ansible.builtin.include_role:
@@ -99,6 +102,7 @@
       loop: "{{ desktop_roles_to_apply }}"
       loop_control:
         loop_var: role_item
+        label: "{{ item }}"
 
     - name: Include Developer Roles
       ansible.builtin.include_role:
@@ -106,6 +110,7 @@
       loop: "{{ dev_roles_to_apply }}"
       loop_control:
         loop_var: role_item
+        label: "{{ item }}"
 
     - name: Include Desktop Application Roles
       ansible.builtin.include_role:
@@ -113,3 +118,4 @@
       loop: "{{ desktop_apps_to_apply }}"
       loop_control:
         loop_var: role_item
+        label: "{{ item }}"

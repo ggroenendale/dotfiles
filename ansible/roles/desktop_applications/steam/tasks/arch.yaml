@@ -1,5 +1,5 @@
-- name: Install Steam
-  pacman:
-    name:
-      - steam
-    state: present
+#- name: Install Steam
+#  pacman:
+#    name: steam
+#    state: present
+#    update_cache: true

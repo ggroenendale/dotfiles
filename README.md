@@ -15,11 +15,23 @@ Personal dotfiles managed with [GNU Stow](https://www.gnu.org/software/stow/) an
 │   ├── desktop_environment/ # Hyprland, Waybar, kitty, fuzzel, mako, etc.
 │   └── neovim_neovide/      # Neovim and Neovide configuration
 ├── .avante/           # AI assistant context, plans, and rules
+├── KnowledgeBase/     # Private notes (folder + README committed, contents ignored)
 ├── .gitignore
 ├── .stow-local-ignore
 ├── AGENTS.md
 └── README.md
 ```
+
+## Private Notes (KnowledgeBase)
+
+The `KnowledgeBase/` directory is a **private space** for personal notes that should **never be committed** to this repository, since the dotfiles are public.
+
+- **Folder committed**: The `KnowledgeBase/` folder and its `README.md` are committed to the repository
+- **Contents ignored**: All other files and subdirectories inside `KnowledgeBase/` are git-ignored via `KnowledgeBase/.gitignore`
+- **Not symlinked**: Excluded via `.stow-local-ignore`
+- **Not referenced**: AI agents must not reference KnowledgeBase contents for context unless explicitly requested by the user
+
+See [KnowledgeBase/README.md](KnowledgeBase/README.md) for details.
 
 ## Quick Start
 

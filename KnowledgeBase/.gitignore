@@ -1,0 +1,11 @@
+# Ignore everything in this directory by default
+*
+
+# But keep the README.md and this .gitignore file committed
+!README.md
+!.gitignore
+
+# Ignore any subdirectories entirely (private notes live here)
+# Subdirectories are ignored by the * above; add explicit ! rules
+# only for files you want committed.
+

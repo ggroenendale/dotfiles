@@ -35,6 +35,6 @@ dependencies:
   - role: common/rust
   - role: common/ruby
   # Other developer specific requirements
-  - role: dev/lazygit
-  - role: dev/lazydocker
-  - role: dev/podman
+  #- role: dev/lazygit
+  #- role: dev/lazydocker
+  #- role: dev/podman

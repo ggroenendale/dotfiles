@@ -23,6 +23,6 @@ galaxy_info:
       versions:
         - all
 
-dependencies:
+dependencies: []
   # No requirements at the moment
-  - role:
+  #- role:

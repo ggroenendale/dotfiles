@@ -1,0 +1,2 @@
+target_user: "{{ ansible_user_id }}"
+hypr_config_dir: "/home/{{ target_user }}/.config/hypr"

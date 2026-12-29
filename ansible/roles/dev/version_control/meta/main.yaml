@@ -1,2 +1,2 @@
-dependencies:
-  - role: core/base_packages
+dependencies: []
+  #- role: core/base_packages

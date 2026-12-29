@@ -23,5 +23,5 @@ galaxy_info:
       versions:
         - all
 
-dependencies:
-  - role: graphics/opengl
+dependencies: []
+  #- role: graphics/opengl

@@ -20,6 +20,23 @@
 # vercmp for version comparisons
 # Used later in maintenance automation
 
+- name: Insert pacman configuration
+  become: true
+  template:
+    src: pacman.conf.j2
+    dest: /etc/pacman.conf
+    owner: root
+    group: root
+    mode: "0644"
+    backup: true
+  register: pacman_conf
+
+- name: Refresh package database after adding pacman config
+  become: true
+  pacman:
+    update_cache: true
+    upgrade: true
+
 - name: Install reflector for mirror management
   pacman:
     name: reflector

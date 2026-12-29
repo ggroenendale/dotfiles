@@ -1,0 +1,7 @@
+- name: Reload Hyprland
+  command:
+    cmd: hyprctl reload
+  environment:
+    XDG_RUNTIME_DIR: "/run/user/{{ansible_user_uid }}"
+  changed_when: false
+  failed_when: false
