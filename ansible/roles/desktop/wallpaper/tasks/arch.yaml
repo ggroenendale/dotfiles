@@ -3,6 +3,20 @@
   pacman:
     name: awww
     state: present
+
+- name: Install Waypaper via pipx
+  become: true
+  become_user: "{{ ansible_user_id }}"
+  community.general.pipx:
+    name: waypaper
+    state: present
+    system_site_packages: true
+
+- name: Ensure pipx bin path is in user PATH
+  become: true
+  become_user: "{{ ansible_user_id }}"
+  command: pipx ensurepath
+  changed_when: false
 #- name: Clone AWWW repository
 #  ansible.builtin.git:
 #    repo: "https://codeberg.org/LGFae/awww.git"
